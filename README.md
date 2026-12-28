@@ -13,9 +13,18 @@ tranches. Paper trading only; no real money.
 
 ```sh
 node main.ts            # grader entrypoint: copies PREDICTED.json to /output
+DRY_RUN=1 node bot.ts 1   # print the tranche 1 plan, place nothing
+                          # (no key needed; DRY_EQUITY overrides the
+                          #  assumed equity, default 100000)
 CT_API_KEY=... COMMIT8=<submitted commit prefix> node bot.ts 1   # tranche 1
 CT_API_KEY=... COMMIT8=<submitted commit prefix> node bot.ts 2   # tranche 2
 ```
+
+Re-running a tranche is safe: before ordering, the bot fetches existing
+orders (`GET /v1/orders`) and skips any whose `client_order_id`
+(`mf1.<COMMIT8>.<i>`) already exists, so a retry cannot double the
+position. Equity and each notional are validated (> 0) before any order
+is sent, and each placed order logs its status and filled quantity.
 
 ---
 
