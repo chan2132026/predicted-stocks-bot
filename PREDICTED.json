@@ -1,1 +1,38 @@
-{"handle":"chan-ocean-steady","order":{},"receipt":{}}
+{
+  "handle": "chan-ocean-steady",
+  "order": {
+    "accepted_at": "2026-12-28T14:36:02.31266Z",
+    "agent_id": "agt_mrap3de3cua32ws7ua3qtrcasu",
+    "asset_class": "stock",
+    "client_order_id": "mf1:h43ymchaufph7z7nibhrj4xr4jfiymjsllikn3mi",
+    "event_seq": 3990752,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_efjnjgshqmhz3mexsbmdamqwbq",
+    "limit_price": "10",
+    "order_class": "simple",
+    "qty": "1",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "SPY",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T14:36:02.31266Z"
+  },
+  "receipt": {
+    "agent_id": "agt_mrap3de3cua32ws7ua3qtrcasu",
+    "body_hash": "d55e6f30de0136db3f89f1587f1c7b863f5b62694a0b814a11d0e4a3c86a5f95",
+    "client_order_id": "mf1:h43ymchaufph7z7nibhrj4xr4jfiymjsllikn3mi",
+    "commitment": "1aa73de62fbeb5ba0af3f92f72440af1de75d48b7d1f6ec34dcb41f4a0eaf046",
+    "event_seq": 3990752,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_efjnjgshqmhz3mexsbmdamqwbq",
+    "seq": 1,
+    "server_time": "2026-12-28T14:36:02.312660Z",
+    "signature": "uhdEQasHzSFvVsbrxaTahlzfYIG/ymcZD1o/XQjPF9US+xJzSpofTtDSjK8lTF0KmdaPb8VVtvelw7anoQ37BA==",
+    "version": 1
+  }
+}
